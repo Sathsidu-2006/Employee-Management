@@ -93,6 +93,39 @@
             </form>
         </section>
 
+        <section class="card">
+            <div class="table-toolbar">
+                <h2>Employee Directory</h2>
+                <input type="search" id="searchInput" class="search-input"
+                    placeholder="Search name, email, phone, or type..." />
+            </div>
+
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Full Name</th>
+                            <th>Email</th>
+                            <th>Phone</th>
+                            <th>Gender</th>
+                            <th>Department</th>
+                            <th>Designation</th>
+                            <th>Type</th>
+                            <th>Joining Date</th>
+                            <th>Salary</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="employeeTableBody">
+                        <tr>
+                            <td colspan="11" class="empty">Loading employees...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
     </main>
 </body>
 
