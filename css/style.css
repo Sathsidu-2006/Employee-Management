@@ -43,3 +43,7 @@ body {
     flex-wrap: wrap;
     margin-bottom: 18px;
 }
+
+header h1{
+    font-size: 26;
+}
