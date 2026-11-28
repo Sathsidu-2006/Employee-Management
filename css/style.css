@@ -138,3 +138,66 @@ header h1{
   flex-wrap: wrap;
   margin-top: 18px;
 }
+
+.btn {
+  border: none;
+  border-radius: 6px;
+  padding: 9px 16px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.5s;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: var(--primary-hover);
+  transform: translateX(2px);
+}
+
+.btn-success {
+  background: var(--success);
+  color: #fff;
+}
+
+.btn-success:hover {
+  background: var(--success-hover);
+}
+
+.btn-secondary {
+  background: #8f969e;
+  color: var(--text);
+  transform: translateX(2px);
+}
+
+.btn-secondary:hover {
+  background: #393d41;
+  transform: translateX(2px);
+}
+
+.btn-sm {
+  padding: 5px 10px;
+  font-size: 0.8rem;
+}
+
+.btn-edit {
+  background: var(--warn);
+  color: #fff;
+}
+
+.btn-edit:hover {
+  background: var(--warn-hover);
+}
+
+.btn-delete {
+  background: var(--danger);
+  color: #fff;
+}
+
+.btn-delete:hover {
+  background: var(--danger-hover);
+}
