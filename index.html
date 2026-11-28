@@ -19,6 +19,80 @@
 
         <div id="alertBanner" class="alert hidden" role="alert"></div>
 
+        <section class="card">
+            <h2 id="formHeading">Add New Employee</h2>
+            <form id="employeeForm" novalidate>
+                <input type="hidden" id="employeeId" />
+
+                <div class="grid">
+                    <div class="field">
+                        <label for="fullName">Full Name *</label>
+                        <input type="text" id="fullName" maxlength="150" required />
+                    </div>
+
+                    <div class="field">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" required />
+                    </div>
+
+                    <div class="field">
+                        <label for="phone">Phone (10 digits)</label>
+                        <input type="tel" id="phone" maxlength="10" placeholder="0771234567" />
+                    </div>
+
+                    <div class="field">
+                        <label for="gender">Gender</label>
+                        <select id="gender">
+                            <option value="">-- Select Gender --</option>
+                            <option value="Male">Male</option>
+                            <option value="Female">Female</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label for="departmentId">Department</label>
+                        <select id="departmentId">
+                            <option value="">-- Select Department --</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label for="designationId">Designation</label>
+                        <select id="designationId" disabled>
+                            <option value="">-- Select Department First --</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label for="employeeType">Employee Type</label>
+                        <select id="employeeType">
+                            <option value="">-- Select Type --</option>
+                            <option value="Permanent">Permanent</option>
+                            <option value="Contract">Contract</option>
+                            <option value="Part-time">Part-time</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label for="dateOfJoining">Date of Joining</label>
+                        <input type="date" id="dateOfJoining" />
+                    </div>
+
+                    <div class="field">
+                        <label for="salary">Monthly Salary</label>
+                        <input type="number" id="salary" step="0.01" min="0" placeholder="0.00" />
+                    </div>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" id="btnSaveEmployee" class="btn btn-primary">Save Employee</button>
+                    <button type="button" id="btnUpdateEmployee" class="btn btn-success hidden">Update Employee</button>
+                    <button type="reset" id="btnResetForm" class="btn btn-secondary">Reset</button>
+                </div>
+            </form>
+        </section>
+
     </main>
 </body>
 
