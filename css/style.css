@@ -15,3 +15,10 @@
   --danger-hover: #dc2626;
   --radius: 8px;
 }
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
