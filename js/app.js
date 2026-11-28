@@ -25,3 +25,13 @@ const els = {
   employeeCountBadge: document.getElementById("employeeCountBadge"),
   alertBanner: document.getElementById("alertBanner")
 };
+
+function showAlert(type, message) {
+  els.alertBanner.textContent = message;
+  els.alertBanner.className = `alert alert-${type}`;
+}
+
+function hideAlert() {
+  els.alertBanner.textContent = "";
+  els.alertBanner.className = "alert hidden";
+}
