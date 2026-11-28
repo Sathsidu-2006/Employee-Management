@@ -201,3 +201,16 @@ header h1{
 .btn-delete:hover {
   background: var(--danger-hover);
 }
+
+.table-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+.table-toolbar h2 {
+  margin-bottom: 0;
+}
