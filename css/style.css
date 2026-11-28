@@ -80,3 +80,7 @@ header h1{
   color: #991b1b;
   border: 1px solid #fca5a5;
 }
+
+.hidden {
+  display: none !important;
+}
