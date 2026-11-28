@@ -250,3 +250,19 @@ tbody tr:hover {
   background: #595a5b;
 }
 
+.pill {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  background: #e0e7ff;
+  color: #1e40af;
+}
+
+.pill-type {
+  background: #f3e8ff;
+  color: #6b21a8;
+}
+
+
